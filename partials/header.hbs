@@ -1,0 +1,22 @@
+<a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header__inner">
+      <a class="logo" href="{{@site.url}}/" aria-label="Sublevel Audio, home">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M12 1.5a10.5 10.5 0 0 1 0 21 6 10.5 0 0 0 0-21z"/></svg>
+        <span>sublevel</span>
+      </a>
+      <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false"><span class="sr-only">Menu</span><span class="menu-btn__bars" aria-hidden="true"></span></button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="{{@site.url}}/"{{#is "home"}} aria-current="page"{{/is}}>Sounds</a></li>
+          <li><a href="{{@site.url}}/#tools">DJ tools</a></li>
+          <li><a href="{{@site.url}}/pricing/"{{#is "page"}}{{#post}}{{#match slug "pricing"}} aria-current="page"{{/match}}{{/post}}{{/is}}>Pricing</a></li>
+          <li><a href="{{@site.url}}/about/"{{#is "page"}}{{#post}}{{#match slug "about"}} aria-current="page"{{/match}}{{/post}}{{/is}}>About</a></li>
+          <li><a href="{{@site.url}}/blog/"{{#is "blog"}} aria-current="page"{{/is}}>Blog</a></li>
+          <li><a href="{{@site.url}}/contact/"{{#is "page"}}{{#post}}{{#match slug "contact"}} aria-current="page"{{/match}}{{/post}}{{/is}}>Contact</a></li>
+          <li class="nav__cta"><a href="{{@site.url}}/pricing/"{{#is "page"}}{{#post}}{{#match slug "pricing"}} aria-current="page"{{/match}}{{/post}}{{/is}}>Start with 100 free credits</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--small header__cta" href="{{@site.url}}/pricing/">Start free</a>
+    </div>
+  </header>
